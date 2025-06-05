@@ -1,0 +1,109 @@
+.admin-dashboard {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 2rem;
+    border-radius: 12px;
+    background-color: #fdfdfd;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .admin-dashboard h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+    color: #333;
+  }
+  
+  .collection-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+  }
+  
+  .collection-table th,
+  .collection-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    vertical-align: middle;
+  }
+  
+  .collection-table th {
+    font-weight: 600;
+    font-size: 15px;
+    color: #555;
+  }
+  
+  .collection-table td:first-child {
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .collection-table td button {
+    background-color: #7086ff;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin-right: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    font-size: 14px;
+  }
+  
+  .collection-table td button:hover {
+    background-color: #5672f1;
+  }
+  
+  .form-section {
+    margin-top: 30px;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+  }
+  
+  .form-section h4 {
+    margin-bottom: 20px;
+    color: #222;
+  }
+  
+  .form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  
+  .form-row label {
+    width: 140px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .form-row input {
+    flex: 1;
+    padding: 8px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .form-section button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #4e8fc6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .form-section button:hover {
+    background-color: #3d7cb2;
+  }
+  .insights-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+  }

@@ -1,0 +1,200 @@
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f7fb;
+  height: 100%;
+}
+
+/* MAIN wrapper */
+.dashboard-page {
+  min-height: 100vh;
+  padding-top: 70px; /* To offset fixed header */
+}
+
+/* HEADER */
+.dashboard-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 98%;
+  height: 70px;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+/* Left (Logo + Location) */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Brand */
+.brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: white;
+}
+
+/* Location Dropdown */
+.location-dropdown {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+/* Right (Auth Section) */
+.auth-section {
+  display: flex;
+  align-items: center;
+}
+
+/* Sign In / Logout Button */
+.auth-button {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  padding: 8px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.auth-button:hover {
+  background: white;
+  color: black;
+}
+
+/* BODY content */
+.dashboard-body {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 2rem 0 0 2rem; /* <-- 2rem left margin */
+}
+
+/* Car Grid */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  justify-content: start; /* Align grid items to the start (left) */
+}
+
+/* Car Card */
+.car-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.car-card:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+/* Book Button */
+.book-button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+
+/* Modal Styling */
+.modal {
+  background: white;
+  padding: 2rem;
+  width: 400px;
+  margin: auto;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Date pickers */
+.date-picker-wrapper {
+  display: flex;
+  justify-content: space-around;
+  margin: 1rem 0;
+}
+
+.check-button, .close-button {
+  background: #007bff;
+  color: white;
+  padding: 0.6rem 1rem;
+  margin: 1rem 0.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 400px;
+  text-align: center;
+}
+
+.check-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.close-button {
+  background: lightgray;
+  color: black;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.availability-message {
+  font-weight: bold;
+  margin-top: 1rem;
+}

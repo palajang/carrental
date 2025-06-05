@@ -1,0 +1,198 @@
+/* AdminInsights.css */
+
+.insights-container {
+    max-width: 800px; /* wider layout */
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  .insights-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+  }
+  
+  .form-section {
+    margin-bottom: 35px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+  }
+  
+  .form-section h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+  }
+  
+  .form-section input {
+    padding: 10px;
+    margin-right: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 200px;
+    font-size: 14px;
+  }
+  
+  .form-section button {
+    padding: 10px 18px;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .form-section button:hover {
+    background-color: #45a049;
+  }
+  
+  .data-table {
+    margin-top: 30px;
+  }
+  
+  .data-table table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .data-table th,
+  .data-table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+  }
+
+  .form-section select {
+    padding: 8px;
+    height: 38px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 180px;
+    margin-right: 10px;
+  }
+
+  /* Highlighted message area */
+.insight-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fff8e1;
+  border: 1px solid #ffecb3;
+  border-radius: 8px;
+  color: #8d6e63;
+  font-weight: 500;
+  font-size: 1rem;
+  text-align: center;
+  box-shadow: 0 0 6px rgba(255, 193, 7, 0.2);
+}
+
+/* Section header icon and title */
+.form-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-section {
+  border: 1px solid #e0e0e0;
+  background-color: #f9f9f9;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Input and button alignment */
+.form-section input,
+.form-section select,
+.form-section button {
+  margin-right: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Consistent green button styling */
+.form-section button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s;
+}
+
+.form-section button:hover {
+  background-color: #45a049;
+}
+
+/* AdminInsights.css */
+
+/* Section styling */
+.form-section {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Input and Select fields */
+.form-section input,
+.form-section select {
+  padding: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-width: 150px;
+}
+
+/* Button styling */
+.form-section button {
+  padding: 10px 18px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-section button:hover {
+  background-color: #45a049;
+}
+
+/* Table styling */
+.insights-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.insights-table th,
+.insights-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.insights-table th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+/* Empty message styling */
+.insight-message {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #888;
+  font-style: italic;
+}

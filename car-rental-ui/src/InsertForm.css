@@ -1,0 +1,92 @@
+.insert-page {
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #f7fbff, #e3efff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .insert-heading {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #222;
+  }
+  
+  .insert-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 350px;
+  }
+  
+  .form-row {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-row label {
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+  
+  .form-row input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+  }
+  
+  .submit-btn,
+  .cancel-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .submit-btn {
+    background-color: #4a90e2;
+    color: white;
+  }
+  
+  .cancel-btn {
+    background-color: #aaa;
+    color: white;
+  }
+
+  .form-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .form-buttons button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    min-width: 100px;
+    max-width: 120px;
+    white-space: nowrap;
+  }
+  
+  .submit-btn {
+    background-color: #4a90e2;
+    color: white;
+  }
+  
+  .cancel-btn {
+    background-color: #ccc;
+    color: #333;
+  }
